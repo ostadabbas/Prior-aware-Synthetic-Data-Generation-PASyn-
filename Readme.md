@@ -10,6 +10,11 @@
   <a href="#Acknowledgments">Acknowledgments</a> 
 </p>
 
+## Update
+
+If you are interested in another implimenetaion of this work, feel free to look over at the second version of this work:
+https://github.com/calebl37/Prior-aware-Synthetic-Data-Generation-PASyn-v2?tab=readme-ov-file
+
 ## Introduction
 <p align="center">
 <img src="figure/overview.jpg" >
